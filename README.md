@@ -24,14 +24,14 @@ Skills are especially powerful for sustainability work because:
 
 | Category | What's covered |
 |---|---|
-| **Emissions & Carbon Accounting** | Scope 1/2/3 calculations, spend-based EEIO (Environmentally-Extended Input-Output) methodology, emission factor lookups, and identifying where decarbonisation creates operational cost advantage |
-| **Reporting & Disclosure** | GRI (Global Reporting Initiative), CSRD (Corporate Sustainability Reporting Directive)/ESRS, TCFD (Task Force on Climate-related Financial Disclosures), ISSB (International Sustainability Standards Board)/IFRS S1-S2 gap analysis and drafting, and translating disclosure data into board-level strategic narratives |
-| **Procurement & Supply Chain** | Supplier data collection, Scope 3 Category 1 workflows, regenerative sourcing assessment, and building supply chain resilience intelligence beyond compliance screening |
-| **Stakeholder Communication** | Board briefs, investor narratives, ESG (Environmental, Social, and Governance) summary documents, and framing sustainability performance as a driver of long-term business value |
-| **Data Analysis & Visualization** | ESG data quality checks, benchmark analysis, dataset structuring, and surfacing insights that connect sustainability performance to financial and operational outcomes |
-| **Document Production** | Proposals, scope-of-work documents, research commissions, and evidence briefs for internal business cases |
-| **Research & Intelligence** | Regulatory monitoring, competitive landscape, literature synthesis, and scanning for emerging risks and opportunities before they reach mainstream reporting |
-| **Strategy & Advisory** | Materiality assessment, target-setting frameworks, transition planning, and designing business systems where sustainability and resilience are built in by default |
+| **Emissions and climate** | Scope 1/2/3 calculations, spend-based EEIO (Environmentally-Extended Input-Output) methodology, emission factor lookups, climate risk, and identifying where decarbonisation creates operational cost advantage |
+| **Reporting and disclosure** | GRI (Global Reporting Initiative), CSRD (Corporate Sustainability Reporting Directive)/ESRS, TCFD (Task Force on Climate-related Financial Disclosures), ISSB (International Sustainability Standards Board)/IFRS S1-S2 gap analysis and drafting, ESG (Environmental, Social, and Governance) data quality checks, and translating disclosure data into board-level strategic narratives |
+| **Supply chain and procurement** | Supplier data collection, Scope 3 Category 1 workflows, supplier assessment, and building supply chain resilience intelligence beyond compliance screening |
+| **Regenerative agriculture** | Regenerative sourcing assessment, field inspection preparation, research synthesis, and return-on-investment modeling for regenerative practices |
+| **Research and writing** | Regulatory monitoring, competitive landscape, literature synthesis, emerging risk scanning, and drafting proposals, scope-of-work documents, and evidence briefs |
+| **Strategy and business case** | Materiality assessment, target-setting frameworks, transition planning, business cases, and designing business systems where sustainability and resilience are built in by default |
+| **Communications and visuals** | Board briefs, investor narratives, ESG summary documents, data visualization, and article graphics |
+| **Other** | Anything that does not fit above. Suggest a new category when you submit |
 
 ---
 
@@ -77,7 +77,7 @@ name: your-skill-name
 description: >
   One-sentence description of what this skill does and when to use it.
   Include trigger phrases, the kinds of requests that should invoke it.
-category: [Emissions & Carbon Accounting | Reporting & Disclosure | ...]
+category: [Emissions and climate | Reporting and disclosure | Supply chain and procurement | Regenerative agriculture | Research and writing | Strategy and business case | Communications and visuals | Other]
 framework_alignment: [GHG Protocol | GRI | CSRD | TCFD | TNFD | ISSB | SBTi | EU Taxonomy | General]
 audience_level: [Beginner | Intermediate | Advanced]
 claude_interface: [Claude.ai | Claude Code | API]
@@ -103,13 +103,13 @@ claude_interface: [Claude.ai | Claude Code | API]
 
 | Skill | Category | Framework | Level |
 |---|---|---|---|
-| AI × Sustainability Weekly Scan | Research & Intelligence | General | Beginner |
-| Field Inspection Prep | Procurement & Supply Chain | General | Intermediate |
-| Low-Computer Article Visuals | Data Analysis & Visualization | General | Advanced |
-| RegenAg Research Synthesis | Procurement & Supply Chain | General | Intermediate |
-| RegenAg ROI Model | Reporting & Disclosure | GHG Protocol \| SBTi \| General | Intermediate |
-| RegenAg Supplier Assessment | Procurement & Supply Chain | GHG Protocol \| GRI \| General | Intermediate |
-| Research Writing Assistant | Document Production | General | Advanced |
+| AI × Sustainability Weekly Scan | Research and writing | General | Beginner |
+| Field Inspection Prep | Regenerative agriculture | General | Intermediate |
+| Low-Compute Article Visuals | Communications and visuals | General | Advanced |
+| RegenAg Research Synthesis | Regenerative agriculture | General | Intermediate |
+| RegenAg ROI (Return on Investment) Model | Regenerative agriculture | GHG Protocol \| SBTi \| General | Intermediate |
+| RegenAg Supplier Assessment | Regenerative agriculture | GHG Protocol \| GRI \| General | Intermediate |
+| Research Writing Assistant | Research and writing | General | Advanced |
 | *(more skills coming, [submit yours](https://github.com/ppwa-io/sustainability-skills-library/issues/new?template=submit-skill.yml)!)* | | | |
 
 ---
