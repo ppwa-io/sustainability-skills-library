@@ -4,6 +4,8 @@ An open-source library of **SKILL.md files** for sustainability practitioners wo
 
 Skills are reusable instruction files that teach Claude a specific workflow once, so you stop re-writing context in every session. This library focuses on skills purpose-built for sustainability work: emissions accounting, disclosure reporting, supply chain analysis, stakeholder communication, and more.
 
+> **Have a skill to share?** [Submit it here](https://github.com/ppwa-io/sustainability-skills-library/issues/new?template=submit-skill.yml) using a simple form. No Git experience needed.
+
 ---
 
 ## What is a SKILL.md?
@@ -55,7 +57,11 @@ Each skill's own README includes any setup steps, required inputs, and example o
 
 ## Contributing a Skill
 
-Contributions are welcome. To submit a skill:
+Contributions are welcome. There are two ways to submit a skill:
+
+**Option 1: Use the submission form (easiest).** [Fill out the form](https://github.com/ppwa-io/sustainability-skills-library/issues/new?template=submit-skill.yml) with your skill name and paste in the skill or a link to it. Every other field is optional, and we will help format it into the library.
+
+**Option 2: Open a pull request.**
 
 1. Fork this repository
 2. Create a folder named after your skill (e.g., `scope3-category1-spend-based/`)
@@ -104,7 +110,7 @@ claude_interface: [Claude.ai | Claude Code | API]
 | RegenAg ROI Model | Reporting & Disclosure | GHG Protocol \| SBTi \| General | Intermediate |
 | RegenAg Supplier Assessment | Procurement & Supply Chain | GHG Protocol \| GRI \| General | Intermediate |
 | Research Writing Assistant | Document Production | General | Advanced |
-| *(more skills coming, submit a pull request!)* | | | |
+| *(more skills coming, [submit yours](https://github.com/ppwa-io/sustainability-skills-library/issues/new?template=submit-skill.yml)!)* | | | |
 
 ---
 
@@ -112,7 +118,7 @@ claude_interface: [Claude.ai | Claude Code | API]
 
 This library was initiated by [PPWA](https://ppwa.io), a sustainable innovation studio with a goal to support sustainability professionals to use AI effectively without requiring a technical background.
 
-If you have a sustainability workflow you'd like to see as a skill, [open an issue](../../issues/new) describing the use case.
+If you have a sustainability workflow you'd like to see as a skill, [submit it through the form](https://github.com/ppwa-io/sustainability-skills-library/issues/new?template=submit-skill.yml) or [open an issue](../../issues/new) describing the use case.
 
 ---
 
