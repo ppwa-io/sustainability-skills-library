@@ -1,0 +1,133 @@
+name: Submit a skill
+description: Share a sustainability skill with the library. No Git experience needed. Only two fields are required.
+title: "[Skill]: "
+labels: ["skill-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for contributing! Fill in what you can and skip anything you are unsure about. We will help with the rest during review.
+
+        **Required:** skill name and the skill itself (pasted or linked). Everything else is optional.
+
+  - type: input
+    id: skill-name
+    attributes:
+      label: Skill name
+      description: A short, descriptive name.
+      placeholder: "e.g., Supplier Sustainability Assessment"
+    validations:
+      required: true
+
+  - type: textarea
+    id: skill-content
+    attributes:
+      label: The skill
+      description: Paste your SKILL.md or prompt instructions here, or link to where it lives (GitHub, Google Doc, etc.). Plain text is fine; you can also drag and drop a file.
+      placeholder: Paste the skill instructions or a link here.
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What does it do?
+      description: One or two sentences on the problem it solves and who it helps.
+      placeholder: "e.g., Scores suppliers on sustainability maturity for sourcing decisions."
+    validations:
+      required: false
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      description: Pick any that fit.
+      multiple: true
+      options:
+        - Reporting and disclosure
+        - Supply chain and procurement
+        - Emissions and climate
+        - Regenerative agriculture
+        - Research and writing
+        - Strategy and business case
+        - Communications and visuals
+        - Other / not sure
+    validations:
+      required: false
+
+  - type: dropdown
+    id: frameworks
+    attributes:
+      label: Framework alignment
+      description: Pick any frameworks the skill draws on.
+      multiple: true
+      options:
+        - None / not framework-specific
+        - GHG Protocol (Greenhouse Gas Protocol)
+        - GRI (Global Reporting Initiative)
+        - ISSB (International Sustainability Standards Board) / IFRS S1 and S2
+        - CSRD (Corporate Sustainability Reporting Directive) / ESRS
+        - SASB (Sustainability Accounting Standards Board)
+        - TCFD (Task Force on Climate-related Financial Disclosures)
+        - SBTi (Science Based Targets initiative)
+        - Other
+    validations:
+      required: false
+
+  - type: dropdown
+    id: audience-level
+    attributes:
+      label: Audience level
+      options:
+        - Beginner
+        - Intermediate
+        - Advanced
+        - Not sure
+    validations:
+      required: false
+
+  - type: dropdown
+    id: interface
+    attributes:
+      label: Where have you used it?
+      multiple: true
+      options:
+        - Claude.ai (web, desktop, or mobile)
+        - Claude Code
+        - Claude API
+        - Other AI tool
+        - Not tested yet
+    validations:
+      required: false
+
+  - type: textarea
+    id: example
+    attributes:
+      label: Example use
+      description: A sample input, output, or short scenario showing the skill in action.
+    validations:
+      required: false
+
+  - type: textarea
+    id: sources
+    attributes:
+      label: Methodology sources
+      description: Standards, papers, or guidance the skill is based on.
+    validations:
+      required: false
+
+  - type: input
+    id: credit
+    attributes:
+      label: How should we credit you?
+      description: Name, organization, or handle. Leave blank to use your GitHub username.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Data check
+      options:
+        - label: This skill contains no proprietary, confidential, or client data.
+          required: true
